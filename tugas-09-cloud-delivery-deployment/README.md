@@ -54,6 +54,7 @@ Kebijakan **Level 2 (AI Assisted Idea Generation & Structuring)** berlaku — li
 | Stefanus Andri Hendrawan | 103072400115 | Analisis dan rekomendasi deployment model (Hybrid Cloud) berbasis 5 karakteristik esensial NIST SP 800-145, perancangan diagram arsitektur cloud terintegrasi, dan penyusunan mitigasi risiko infrastruktur. |
 | Fatih Khairu Alfifajri | 103072400105 | Analisis pemetaan service model (IaaS, PaaS, SaaS) untuk tiap komponen sistem data kependudukan, perbandingan komprehensif dengan alternatif yang ditolak (Public & Private murni), dan dokumentasi `JURNAL.md`. |
 | Moh Irham Maulana A.S | 103072400063 | Evaluasi risiko spesifik kepatuhan UU PDP & kebocoran data lintas segmen, perumusan solusi mitigasi teknis (tokenization & mTLS), perancangan skenario tandingan instansi daerah pelosok (Hub-and-Spoke SaaS), dan finalisasi laporan. |
+| Zain Ahmad Suraiban | 103072430001 | Analisis kepatuhan kedaulatan data hukum (UU PDP No. 27/2022 & PP PSTE No. 71/2019), komparasi risiko yurisdiksi ekstrateritorial (US CLOUD Act), dan perumusan tata kelola operasional cloud. |
 
 ---
 

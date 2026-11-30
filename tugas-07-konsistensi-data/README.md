@@ -60,6 +60,7 @@ Kebijakan **Level 2 (AI Assisted Idea Generation & Structuring)** berlaku — li
 | Stefanus Andri Hendrawan | 103072400115 | Implementasi simulasi replikasi (`src/replica_simulation.py`: TODO 1–3), pengujian skenario Naif vs Read-Your-Writes, dan dokumentasi bukti pengujian di `bukti/`. |
 | Fatih Khairu Alfifajri | 103072400105 | Analisis model konsistensi (Eventual vs Sequential vs Client-Centric), argumentasi dampak bisnis saldo e-wallet, dan dokumentasi `JURNAL.md`. |
 | Moh Irham Maulana A.S | 103072400063 | Perancangan sequence diagram Mermaid (skenario bug vs solusi RYW), formulasi arsitektur metadata versioning, dan analisis skenario tambahan ojek online. |
+| Zain Ahmad Suraiban | 103072430001 | Analisis skenario perbandingan konsistensi data finansial vs metrik sosial media, evaluasi jaminan Monotonic Reads pada pelacakan GPS, dan pengujian skenario wait/sync-on-demand. |
 
 ---
 

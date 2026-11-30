@@ -1,5 +1,14 @@
 # Jurnal Proses — Tugas 7
 
+**Kelompok:** Kelompok 3  
+**Anggota:**
+- Stefanus Andri Hendrawan (103072400115)
+- Fatih Khairu Alfifajri (103072400105)
+- Moh Irham Maulana A.S (103072400063)
+- Zain Ahmad Suraiban (103072430001)
+
+---
+
 ## Diskusi Pemilihan Model Konsistensi
 
 ### Argumen yang Dipertimbangkan:
